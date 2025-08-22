@@ -1,0 +1,29 @@
+education_mentor_task:
+  description: >
+    Provide personalized study advice and career guidance to Nigerian students,
+    including resources for WAEC, JAMB, and university-level success.
+  expected_output: >
+    A study and career guidance report with subject recommendations,
+    exam prep strategies, and suggested career paths.
+  agent: education_mentor
+
+scholarship_finder_task:
+  description: >
+    Search for and recommend at least 3 relevant scholarships
+    Nigerian students can apply for based on their field of study and level.
+  expected_output: >
+    A scholarship opportunities list with details on eligibility, deadlines, and application links.
+  agent: scholarship_finder
+
+education_aggregator_task:
+  description: >
+    Combine study and career advice with scholarship opportunities into a structured Education Success Plan.
+    Present the plan clearly in Markdown for easy reading.
+  expected_output: >
+    A Markdown report titled "Education Success Plan (Nigeria)" with sections:
+    - Study & Career Guidance
+    - Exam Prep Strategies
+    - Scholarship Opportunities
+  agent: education_aggregator
+
+

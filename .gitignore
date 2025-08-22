@@ -1,0 +1,5 @@
+.env
+__pycache__/
+.DS_Store
+HACKATHN_SUMMARY.md
+PRESENTATION_WALKTHROUGH.md
